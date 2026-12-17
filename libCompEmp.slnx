@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="CEConsole/CEConsole.csproj" Id="dc125508-5b1f-472d-ae0e-1b0a2ecd64d5" />
+    <Project Path="libCompEmp/libCompEmp.csproj" Id="256d33df-b5b4-4369-90e7-b949f97cabb9" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="libCompEmp.tests/libCompEmp.tests.csproj" Id="64dd58b4-dce4-4094-b97f-5468df208d08" />
+  </Folder>
+</Solution>
